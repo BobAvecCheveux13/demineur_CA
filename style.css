@@ -1,0 +1,53 @@
+body { 
+    background-color: #008080; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    height: 100vh; 
+    margin: 0; 
+}
+
+.game-wrapper { 
+    background-color: #bdbdbd; 
+    padding: 10px; 
+    border: 3px solid; 
+    border-color: #eee #7b7b7b #7b7b7b #eee; 
+}
+
+.stats-bar {
+    display: flex;
+    justify-content: space-between;
+    padding: 5px;
+    margin-bottom: 10px;
+    border: 2px inset #eee;
+}
+
+#board {
+    display: grid;
+    /* Force 10 colonnes de 30 pixels */
+    grid-template-columns: repeat(10, 30px);
+    grid-template-rows: repeat(10, 30px);
+    border: 2px inset #eee;
+}
+
+.cell {
+    width: 30px;
+    height: 30px;
+    background-color: #bdbdbd;
+    border: 3px solid;
+    border-color: #eee #7b7b7b #7b7b7b #eee;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-family: sans-serif;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+.cell.revealed {
+    border: 1px solid #7b7b7b;
+    background-color: #ddd;
+}
+
+.cell.mine { background-color: red; }
